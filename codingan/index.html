@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b20">
+  <meta name="description" content="Portofolio pribadi Asep Sopian, Mahasiswa IT yang tertarik pada programming dan teknologi.">
+  <title>Asep Sopian | IT Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">ASEP<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Buka navigasi" aria-expanded="false">☰</button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#contact" class="nav-contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <div class="status">
+          <span class="status-dot"></span>
+          Mahasiswa / Pelajar IT
+        </div>
+
+        <p class="intro">HALO, SELAMAT DATANG DI PORTOFOLIO SAYA</p>
+
+        <h1>Saya <span class="gradient">Asep Sopian</span></h1>
+
+        <h2>Seorang <span id="typing">IT Student</span><span class="cursor">|</span></h2>
+
+        <p class="hero-description">
+          Saya memiliki ketertarikan pada dunia teknologi,
+          pemrograman, dan pengembangan aplikasi.
+          Saya senang belajar, bereksperimen, serta membangun
+          solusi digital melalui kreativitas dan teknologi.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Lihat Proyek ↗</a>
+          <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/asepsopiann55" target="_blank"
+             rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/" target="_blank"
+             rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="glow"></div>
+        <div class="profile-frame">
+          <img src="assets/profile.jpg"
+               alt="Foto profil Asep Sopian"
+               onerror="this.style.display='none';document.getElementById('avatarFallback').style.display='flex'">
+          <div class="avatar-fallback" id="avatarFallback">AS</div>
+        </div>
+        <div class="floating-card">
+          <span>💻</span>
+          <div>
+            <strong>Always Learning</strong>
+            <small>Growing with Technology</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">KENALI SAYA</p>
+        <h2>Tentang <span class="gradient">Saya</span></h2>
+      </div>
+
+      <div class="about-box">
+        <div class="about-icon">👨‍💻</div>
+        <div>
+          <h3>Halo, saya Asep Sopian!</h3>
+          <p>
+            Saya adalah mahasiswa/pelajar di bidang IT yang memiliki
+            semangat untuk terus mengembangkan kemampuan di dunia
+            teknologi. Saya tertarik mempelajari pemrograman,
+            pengembangan website, kecerdasan buatan, dan teknologi
+            digital lainnya.
+          </p>
+          <p>
+            Bagi saya, setiap proyek adalah kesempatan untuk belajar,
+            mencoba hal baru, dan meningkatkan kemampuan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">KEMAMPUAN SAYA</p>
+        <h2>My <span class="gradient">Skills</span></h2>
+        <p>Teknologi yang sedang saya pelajari dan kembangkan.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <span class="skill-icon">🌐</span>
+          <h3>HTML</h3>
+          <p>Struktur halaman website.</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">🎨</span>
+          <h3>CSS</h3>
+          <p>Desain dan tampilan website.</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">⚡</span>
+          <h3>JavaScript</h3>
+          <p>Interaksi dan logika website.</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">🐍</span>
+          <h3>Python</h3>
+          <p>Pemrograman dan pengolahan data.</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">👁️</span>
+          <h3>OpenCV</h3>
+          <p>Eksperimen pengolahan citra.</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">🤖</span>
+          <h3>MediaPipe</h3>
+          <p>saya adalah web DEVELOPMENT.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">HASIL KARYA</p>
+        <h2>My <span class="gradient">Projects</span></h2>
+        <p>Beberapa proyek yang saya kerjakan dan pelajari.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-art art-one">✋</div>
+          <div class="project-info">
+            <span class="project-type">COMPUTER VISION</span>
+            <h3>jasa pembuat web</h3>
+            <p>
+              membuat web pemula.
+            </p>
+            <div class="tags">
+              <span>Python</span><span>OpenCV</span><span>MediaPipe</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art art-two">🌐</div>
+          <div class="project-info">
+            <span class="project-type">WEB DEVELOPMENT</span>
+            <h3>Personal Portfolio</h3>
+            <p>
+              Website pribadi untuk memperkenalkan profil,
+              kemampuan, dan hasil karya.
+            </p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art art-three">💡</div>
+          <div class="project-info">
+            <span class="project-type">LEARNING PROJECT</span>
+            <h3>Future Project</h3>
+            <p>
+              Ruang untuk menampilkan proyek teknologi
+              berikutnya yang akan saya kembangkan.
+            </p>
+            <div class="tags">
+              <span>Learning</span><span>Innovation</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container" id="contact">
+      <div class="contact-box">
+        <p class="eyebrow">MARI TERHUBUNG</p>
+        <h2>Punya Ide atau Ingin <span class="gradient">Berkolaborasi?</span></h2>
+        <p>
+          Saya terbuka untuk berdiskusi, belajar bersama,
+          dan menjalin kolaborasi di bidang teknologi.
+        </p>
+        <div class="contact-buttons">
+          <a class="btn btn-primary"
+             href="mailto:asepsopiann55@gmail.com">✉ Kirim Email</a>
+          <a class="btn btn-outline"
+             href="https://wa.me/085770851563"
+             target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home" class="logo">ASEP<span>.</span></a>
+    <p>© <span id="year"></span> Asep Sopian. Dibuat dengan semangat belajar.</p>
+    <a href="#home" class="back-top">Kembali ke atas ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
